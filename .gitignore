@@ -1,0 +1,51 @@
+# macOS
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+#enviroment variables and credential
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_ed25519
+id_rsa
+
+# Personal configurations
+backups/
+config/local/
+secrets/
+.ssh/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+tmp/
+
+# Swift and Xcode
+.build/
+DerivedData/
+xcuserdata/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Local IDE settings
+.idea/
+.vscode/
+
+# Runtime files
+*.pid
+*.sock
