@@ -1,0 +1,99 @@
+
+# ==========================================
+# GAMMAOS — GENESIS
+# Module: Starship
+# Theme: Stark HUD
+# Version: 0.1.0
+# ==========================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "stark"
+
+# Prompt layout
+format = """
+[╭─ GAMMA](bold emerald)[OS](bold purple)[ // ](muted)[DEV](bold cyan)
+[│ ](emerald)$directory
+([│ ](emerald)$git_branch$git_status$nodejs$python$rust$swift$cmd_duration
+)[╰─ ](emerald)$character"""
+
+# Color system
+[palettes.stark]
+emerald = "#00F5A0"
+purple = "#B66CFF"
+cyan = "#00D9FF"
+background = "#090D14"
+gunmetal = "#182230"
+platinum = "#E2E8F0"
+muted = "#64748B"
+error = "#FF5577"
+warning = "#F5C96A"
+
+# Current directory
+[directory]
+style = "bold purple"
+format = "[$path]($style)[$read_only](error)"
+truncation_length = 4
+truncate_to_repo = false
+truncation_symbol = "…/"
+home_symbol = "~"
+read_only = " RO"
+
+# Git branch
+[git_branch]
+symbol = " "
+style = "cyan"
+format = "[$symbol$branch]($style) "
+
+# Git status
+[git_status]
+style = "warning"
+format = '([\[$all_status$ahead_behind\]]($style) )'
+conflicted = "×"
+ahead = "↑${count}"
+behind = "↓${count}"
+diverged = "↕"
+untracked = "?"
+stashed = "≡"
+modified = "!"
+staged = "+"
+renamed = "»"
+deleted = "−"
+
+# Node.js
+[nodejs]
+symbol = "Node "
+style = "emerald"
+format = "[· $symbol$version]($style) "
+
+# Python
+[python]
+symbol = "Python "
+style = "warning"
+format = "[· $symbol$version]($style) "
+
+# Rust
+[rust]
+symbol = "Rust "
+style = "warning"
+format = "[· $symbol$version]($style) "
+
+# Swift
+[swift]
+symbol = "Swift "
+style = "platinum"
+format = "[· $symbol$version]($style) "
+
+# Command execution time
+[cmd_duration]
+min_time = 2000
+style = "muted"
+format = "[· $duration]($style) "
+
+# Command input
+[character]
+success_symbol = "[❯](bold emerald)"
+error_symbol = "[❯](bold error)"
+vimcmd_symbol = "[❮](bold purple)"
+

@@ -1,0 +1,49 @@
+#========================================
+#GAMMAOS - GENESIS
+#Module: Ghostty
+#Version: 0.1.0
+#========================================
+
+# Typography
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 14
+
+# Core colors
+background = #090D14
+foreground = #E2E8F0
+
+# Window appearance
+background-opacity = 0.90
+background-blur = 20
+window-padding-x = 16
+window-padding-y = 16
+
+# Cursor
+cursor-color = #00F5A0
+cursor-style = underline
+cursor-style-blink = false
+shell-integration-features = no-cursor
+
+# Text selection
+selection-background = #B66CFF
+selection-foreground = #090D14
+
+# ANSI standard colors
+palette = 0=#182230
+palette = 1=#FF5577
+palette = 2=#00F5A0
+palette = 3=#F5C96A
+palette = 4=#00D9FF
+palette = 5=#B66CFF
+palette = 6=#00D9FF
+palette = 7=#E2E8F0
+
+# ANSI bright colors
+palette = 8=#64748B
+palette = 9=#FF8099
+palette = 10=#66FFC4
+palette = 11=#FFE29A
+palette = 12=#80E5FF
+palette = 13=#D4A1FF
+palette = 14=#99FFF5
+palette = 15=#FFFFFF
