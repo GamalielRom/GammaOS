@@ -1,0 +1,213 @@
+// ==========================================
+// GAMMAOS — GENESIS
+// Module: Fastfetch
+// Theme: Stark
+// Version: 0.1.0
+// ==========================================
+
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+    // GammaOS Unicode Signature
+    "logo": {
+        "type": "file",
+        "source": "~/.config/fastfetch/gammaos-unicode.txt",
+        "padding": {
+            "top": 1,
+            "left": 1,
+            "right": 4
+        },
+        "color": {
+            "1": "#00F5A0",
+            "2": "#B66CFF"
+        }
+    },
+
+    // Visual identity
+    "display": {
+        "separator": "  ",
+        "color": {
+            "keys": "#B66CFF",
+            "output": "#E2E8F0"
+        },
+        "key": {
+            "width": 16
+        },
+        "percent": {
+            "type": 3
+        },
+        "bar": {
+            "width": 12,
+            "char": {
+                "elapsed": "■",
+                "total": "."
+            },
+            "border": {
+                "left": "[",
+                "right": "]"
+            },
+            "color": {
+                "elapsed": "#00F5A0",
+                "total": "#64748B",
+                "border": "#B66CFF"
+            }
+        },
+        "temp": {
+            "unit": "C",
+            "ndigits": 1,
+            "color": {
+                "green": "#00F5A0",
+                "yellow": "#FFBF47",
+                "red": "#FF5263"
+            }
+        }
+    },
+
+    "modules": [
+
+        // Brand identity
+        {
+            "type": "custom",
+            "format": "GAMMA INDUSTRIES",
+            "outputColor": "#00F5A0"
+        },
+        {
+            "type": "custom",
+            "format": "GAMMAOS // GENESIS v0.0.1",
+            "outputColor": "#B66CFF"
+        },
+
+        "break",
+
+        // System identity
+        {
+            "type": "custom",
+            "format": "╭─ SYSTEM",
+            "outputColor": "#00F5A0"
+        },
+        {
+            "type": "os",
+            "key": "│ OS",
+            "format": "{name} {version}"
+        },
+        {
+            "type": "host",
+            "key": "│ HOST"
+        },
+        {
+            "type": "kernel",
+            "key": "│ KERNEL"
+        },
+        {
+            "type": "uptime",
+            "key": "│ UPTIME"
+        },
+        {
+            "type": "shell",
+            "key": "│ SHELL"
+        },
+        {
+            "type": "terminal",
+            "key": "│ TERMINAL"
+        },
+
+        // Hardware performance
+        {
+            "type": "custom",
+            "format": "├─ PERFORMANCE",
+            "outputColor": "#00F5A0"
+        },
+        {
+            "type": "cpu",
+            "key": "│ CPU",
+            "format": "{name}"
+        },
+        {
+            "type": "gpu",
+            "key": "│ GPU",
+            "format": "{name}"
+        },
+        {
+            "type": "cpuusage",
+            "key": "│ CPU LOAD",
+            "format": "{avg-bar} {avg}"
+        },
+        {
+            "type": "memory",
+            "key": "│ MEMORY",
+            "format": "{percentage-bar} {percentage} ({used}/{total})"
+        },
+        {
+            "type": "disk",
+            "key": "│ STORAGE",
+            "folders": "/",
+            "format": "{size-percentage-bar} {size-percentage} ({size-used}/{size-total})"
+        },
+
+        // Thermal monitoring
+        {
+            "type": "custom",
+            "format": "├─ THERMAL SENSORS",
+            "outputColor": "#00F5A0"
+        },
+        {
+            "type": "cpu",
+            "key": "│ CPU TEMP",
+            "temp": true,
+            "format": "{temperature}"
+        },
+        {
+            "type": "gpu",
+            "key": "│ GPU TEMP",
+            "temp": true,
+            "format": "{temperature}"
+        },
+        {
+            "type": "battery",
+            "key": "│ BAT TEMP",
+            "temp": true,
+            "format": "{temperature}"
+        },
+
+        // Power management
+        {
+            "type": "custom",
+            "format": "├─ POWER SYSTEM",
+            "outputColor": "#00F5A0"
+        },
+        {
+            "type": "battery",
+            "key": "│ BATTERY",
+            "format": "{capacity-bar} {capacity}"
+        },
+        {
+            "type": "battery",
+            "key": "│ CYCLES",
+            "format": "{cycle-count}"
+        },
+
+        // Display telemetry
+        {
+            "type": "custom",
+            "format": "├─ DISPLAY SYSTEM",
+            "outputColor": "#00F5A0"
+        },
+        {
+            "type": "display",
+            "key": "│ DISPLAY",
+            "format": "{width}x{height} @ {refresh-rate}Hz"
+        },
+        {
+            "type": "brightness",
+            "key": "│ BRIGHTNESS",
+            "format": "{percentage-bar} {percentage}"
+        },
+
+        // Workspace status
+        {
+            "type": "custom",
+            "format": "╰─ DEV // STARK",
+            "outputColor": "#00F5A0"
+        }
+    ]
+}
